@@ -8,13 +8,13 @@
 
 ## Iteración 2: Motor de análisis (Core CMYK)
 - [x] 2.1 Implement `src/services/analysis_engine.py` for PDF analysis (PyMuPDF, NumPy) [High]
-- [ ] 2.2 Implement business logic for cost estimation (RN1-RN6) [Medium]
-- [ ] 2.3 Implement Celery task `src/tasks/estimation.py` for async processing [Medium]
+- [x] 2.2 Implement business logic for cost estimation (RN1-RN6) [Medium]
+- [x] 2.3 Implement Celery task `src/tasks/estimation.py` for async processing [Medium]
 
 ## Iteración 3: API Endpoints
-- [ ] 3.1 Implement `POST /api/v1/quotes/estimate` for job submission [Low]
-- [ ] 3.2 Implement status polling and result retrieval API endpoints [Low]
-- [ ] 3.3 Implement admin CRUD endpoints for pricing (Toner, Paper, Wear, Finishes) [Medium]
+- [x] 3.1 Implement `POST /api/v1/quotes/estimate` for job submission [Low]
+- [x] 3.2 Implement status polling and result retrieval API endpoints [Low]
+- [x] 3.3 Implement admin CRUD endpoints for pricing (Toner, Paper, Wear, Finishes) [Medium]
 
 ## Iteración 4: Integración Frontend
 - [ ] 4.1 Develop estimation forms (upload, parameters, finishes) [Medium]
