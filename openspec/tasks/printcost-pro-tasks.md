@@ -7,7 +7,7 @@
 - [ ] 1.4 Implement database initialization and migration scripts [Low]
 
 ## Iteración 2: Motor de análisis (Core CMYK)
-- [ ] 2.1 Implement `src/services/engine.py` for PDF analysis (PyMuPDF, Pillow, NumPy) [High]
+- [x] 2.1 Implement `src/services/analysis_engine.py` for PDF analysis (PyMuPDF, NumPy) [High]
 - [ ] 2.2 Implement business logic for cost estimation (RN1-RN6) [Medium]
 - [ ] 2.3 Implement Celery task `src/tasks/estimation.py` for async processing [Medium]
 
